@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manan Kumar | Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #050505; /* Fallback */
+        }
+        .resume-container {
+            max-width: 900px;
+            margin: 100px auto 50px;
+            padding: 50px;
+            background: rgba(20, 22, 25, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+            color: #e5e7eb;
+        }
+        .resume-header {
+            text-align: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding-bottom: 25px;
+            margin-bottom: 35px;
+        }
+        .resume-header-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+        .resume-profile-pic {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid rgba(212, 175, 55, 0.6);
+            box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+        }
+        .resume-title-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .resume-header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #D4AF37, #F3E5AB);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -1px;
+        }
+        .contact-info-resume {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+            color: #9ca3af;
+            font-size: 0.95rem;
+            font-family: 'Inter', sans-serif;
+        }
+        .contact-info-resume span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .contact-info-resume a {
+            color: #10b981;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .contact-info-resume a:hover {
+            color: #34d399;
+            text-decoration: underline;
+        }
+        .resume-section {
+            margin-bottom: 35px;
+        }
+        .resume-section h2 {
+            font-size: 1.5rem;
+            color: #D4AF37;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .resume-section h2 i {
+            font-size: 1.2rem;
+            color: #10b981;
+        }
+        .resume-item {
+            margin-bottom: 20px;
+        }
+        .resume-item h3 {
+            font-size: 1.2rem;
+            color: #f3f4f6;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        .resume-item .subtitle {
+            font-weight: 600;
+            color: #10b981;
+            font-size: 0.95rem;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-family: 'Inter', sans-serif;
+        }
+        .resume-item p {
+            color: #9ca3af;
+            line-height: 1.7;
+            font-size: 1rem;
+            font-family: 'Inter', sans-serif;
+        }
+        .resume-list {
+            list-style-type: none;
+            padding-left: 0;
+            color: #9ca3af;
+            font-family: 'Inter', sans-serif;
+        }
+        .resume-list li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+            position: relative;
+            padding-left: 20px;
+        }
+        .resume-list li::before {
+            content: "▹";
+            color: #10b981;
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: bold;
+        }
+        .skills-grid-resume {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            font-family: 'Inter', sans-serif;
+        }
+        .skill-group {
+            background: rgba(255,255,255,0.03);
+            padding: 15px;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .skill-group strong {
+            color: #f3f4f6;
+            display: block;
+            margin-bottom: 5px;
+            font-size: 0.95rem;
+        }
+        .skill-group span {
+            color: #9ca3af;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .back-btn {
+            position: fixed;
+            top: 25px;
+            left: 25px;
+            z-index: 1000;
+            background: rgba(20, 22, 25, 0.8);
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+        .back-btn:hover {
+            background: #D4AF37;
+            color: #050505;
+        }
+        .download-btn-container {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .btn-download {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: white;
+            border: none;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .btn-download:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.5);
+        }
+        
+        /* Print Styles */
+        @media print {
+            body { background: white; color: black; margin: 0; padding: 0; }
+            .resume-container { 
+                box-shadow: none; 
+                border: none; 
+                max-width: 100%; 
+                margin: 0; 
+                padding: 20px; 
+                background: white; 
+                color: black; 
+                border-radius: 0;
+            }
+            .back-btn, .download-btn-container, .glow-bg { display: none !important; }
+            .resume-header h1 { 
+                color: black; 
+                -webkit-text-fill-color: black; 
+                background: none; 
+            }
+            .resume-section h2 { 
+                color: #333; 
+                border-bottom: 2px solid #ddd; 
+            }
+            .resume-section h2 i { display: none; }
+            .resume-item h3 { color: #111; }
+            .resume-item .subtitle { color: #444; }
+            .resume-item p, .resume-list li, .skill-group span { color: #333; }
+            .skill-group strong { color: #111; }
+            .skill-group { background: transparent; border: none; padding: 0; margin-bottom: 10px; }
+            .contact-info-resume a { color: #000; text-decoration: none; }
+            .resume-list li::before { color: #666; }
+            .skills-grid-resume { page-break-inside: avoid; }
+        }
+
+        @media (max-width: 768px) {
+            .resume-container {
+                margin: 80px 20px 40px;
+                padding: 30px 20px;
+            }
+            .resume-item .subtitle {
+                flex-direction: column;
+                gap: 5px;
+            }
+            .skills-grid-resume {
+                grid-template-columns: 1fr;
+            }
+            .back-btn {
+                top: 15px;
+                left: 15px;
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+            .resume-header-content {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+        }
+        @media print {
+            .resume-header-content {
+                flex-direction: row;
+                justify-content: flex-start;
+                text-align: left;
+                gap: 2rem;
+            }
+            .resume-title-info {
+                align-items: flex-start;
+            }
+            .contact-info-resume {
+                justify-content: flex-start;
+            }
+        }
+
+        /* Light Theme Overrides */
+        body.light-theme {
+            background-color: #f5f0e6;
+        }
+        body.light-theme .resume-container {
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+            color: #333333;
+        }
+        body.light-theme .resume-header {
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+        body.light-theme .resume-header h1 {
+            background: linear-gradient(135deg, #111, #444);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        body.light-theme .resume-section h2 {
+            color: #222;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        body.light-theme .resume-item h3 {
+            color: #111;
+        }
+        body.light-theme .resume-item p,
+        body.light-theme .resume-list li {
+            color: #555;
+        }
+        body.light-theme .skill-group {
+            background: rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        body.light-theme .skill-group strong {
+            color: #222;
+        }
+        body.light-theme .skill-group span {
+            color: #555;
+        }
+        body.light-theme .contact-info-resume {
+            color: #555;
+        }
+        body.light-theme .contact-info-resume a {
+            color: #059669;
+        }
+        body.light-theme .back-btn {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid #111;
+            color: #111;
+        }
+        body.light-theme .back-btn:hover {
+            background: #111;
+            color: #fff;
+        }
+
+        /* Theme Toggle Button Styles */
+        .theme-toggle {
+            position: fixed;
+            top: 24px;
+            right: 5%;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(20, 22, 25, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: #D4AF37;
+            font-size: 1rem;
+            cursor: pointer;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+        .theme-toggle:hover {
+            transform: translateY(-3px);
+            background: #D4AF37;
+            color: #050505;
+        }
+        body.light-theme .theme-toggle {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            color: #050505;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        body.light-theme .theme-toggle:hover {
+            background: #111;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back</a>
+    
+    <!-- Background Glow -->
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+    <div class="glow-bg glow-3"></div>
+
+    <div class="resume-container">
+        <div class="resume-header">
+            <div class="resume-header-content">
+                <img src="WhatsApp Image 2026-04-21 at 7.49.48 PM.jpeg" alt="Manan Kumar" class="resume-profile-pic">
+                <div class="resume-title-info">
+                    <h1>Manan Kumar</h1>
+                    <div class="contact-info-resume">
+                        <span><i class="fas fa-map-marker-alt"></i> Faridabad, India</span>
+                        <span><i class="fas fa-envelope"></i> <a href="mailto:khandelwalmanan8055@gmail.com">khandelwalmanan8055@gmail.com</a></span>
+                        <span><i class="fas fa-phone"></i> +91-XXXXXXXXXX</span>
+                        <span><i class="fab fa-github"></i> <a href="https://github.com/singodiyamanan" target="_blank">GitHub</a></span>
+                        <span><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/manan-kumar-082415405/" target="_blank">LinkedIn</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="resume-section">
+            <h2><i class="fas fa-bullseye"></i> Objective</h2>
+            <p>Motivated B.Tech Computer Science student specializing in AI & ML with a strong foundation in Python and Data Structures. Passionate about building efficient, scalable software and solving real-world problems through technology. Seeking opportunities to apply my skills in software development and grow as a developer.</p>
+        </div>
+
+        <div class="resume-section">
+            <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+            <div class="resume-item">
+                <h3>B.Tech in Computer Science Engineering (AI & ML)</h3>
+                <div class="subtitle">
+                    <span>Manav Rachna University</span>
+                    <span>2025 – 2029 (Expected)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="resume-section">
+            <h2><i class="fas fa-laptop-code"></i> Technical Skills</h2>
+            <div class="skills-grid-resume">
+                <div class="skill-group">
+                    <strong>Languages:</strong> <span>Python, Java, C++, C, JavaScript</span>
+                </div>
+                <div class="skill-group">
+                    <strong>AI & ML:</strong> <span>Machine Learning Pipelines, NLP, Data Science, NumPy, Pandas</span>
+                </div>
+                <div class="skill-group">
+                    <strong>Design & Web:</strong> <span>UI/UX Design, Figma, Web Development, HTML, CSS</span>
+                </div>
+                <div class="skill-group">
+                    <strong>Engineering:</strong> <span>CAD Design, 3D Modelling</span>
+                </div>
+                <div class="skill-group">
+                    <strong>Core Concepts:</strong> <span>Data Structures & Algorithms, OOPs</span>
+                </div>
+                <div class="skill-group">
+                    <strong>Tools:</strong> <span>Git, GitHub, VS Code</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="resume-section">
+            <h2><i class="fas fa-project-diagram"></i> Projects</h2>
+            
+            <div class="resume-item">
+                <h3>AI Chatbot System</h3>
+                <div class="subtitle">
+                    <span>Python, NLP</span>
+                </div>
+                <ul class="resume-list">
+                    <li>Built an intelligent conversational agent utilizing natural language processing techniques.</li>
+                    <li>Designed to understand natural language queries and provide contextual responses.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3>Data Analysis Dashboard</h3>
+                <div class="subtitle">
+                    <span>Python, Data Science, ML</span>
+                </div>
+                <ul class="resume-list">
+                    <li>Developed a data visualization tool to process and display real-world datasets.</li>
+                    <li>Integrated interactive charts, pattern detection, and predictive analytics.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3>Library Management System</h3>
+                <div class="subtitle">
+                    <span>Java, OOP, DSA</span>
+                </div>
+                <ul class="resume-list">
+                    <li>Created a full-featured application for comprehensive library operations and book inventory.</li>
+                    <li>Implemented user records management, borrowing/returning workflows, and deadline tracking.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3>Student Data Management System</h3>
+                <div class="subtitle">
+                    <span>C / Python</span>
+                </div>
+                <ul class="resume-list">
+                    <li>Developed a program to efficiently store, retrieve, and manage extensive student records.</li>
+                    <li>Implemented and optimized foundational sorting (Bubble Sort) and searching (Binary Search) algorithms.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3>Personal Portfolio Website & UI Design System</h3>
+                <div class="subtitle">
+                    <span>HTML, CSS, JS, Figma</span>
+                </div>
+                <ul class="resume-list">
+                    <li>Designed and deployed a responsive, highly animated personal portfolio with modern UI.</li>
+                    <li>Built a comprehensive design system featuring reusable components, typography scales, and color palettes.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3>3D CAD Model Project</h3>
+                <div class="subtitle">
+                    <span>CAD, Engineering</span>
+                </div>
+                <ul class="resume-list">
+                    <li>Executed precision engineering design including detailed 3D modeling and dimensional analysis.</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="skills-grid-resume">
+            <div class="resume-section">
+                <h2><i class="fas fa-handshake"></i> Soft Skills</h2>
+                <ul class="resume-list">
+                    <li>Analytical & Problem-Solving Mindset</li>
+                    <li>Quick Learner & Adaptable</li>
+                    <li>Team Collaboration</li>
+                    <li>Time Management & Planning</li>
+                </ul>
+            </div>
+            
+            <div class="resume-section">
+                <h2><i class="fas fa-trophy"></i> Achievements</h2>
+                <ul class="resume-list">
+                    <li>Solved multiple DSA problems on platforms like LeetCode</li>
+                    <li>Actively learning AI/ML concepts and software development</li>
+                    <li>Built hands-on academic and personal projects</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="resume-section">
+            <h2><i class="fas fa-certificate"></i> Certifications & Interests</h2>
+            <div class="skills-grid-resume">
+                <ul class="resume-list">
+                    <li>Python Programming Certification</li>
+                    <li>Artificial Intelligence & Machine Learning</li>
+                </ul>
+                <ul class="resume-list">
+                    <li>Software Development</li>
+                    <li>Competitive Programming</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="download-btn-container">
+            <button class="btn-download" onclick="window.print()">
+                <i class="fas fa-download"></i> Download PDF
+            </button>
+        </div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        const icon = themeToggle.querySelector('i');
+
+        // Check for saved theme
+        const savedTheme = localStorage.getItem('portfolioTheme');
+        if (savedTheme === 'light') {
+            body.classList.add('light-theme');
+            icon.classList.remove('fa-sun');
+            icon.classList.add('fa-moon');
+        }
+
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('light-theme');
+            if (body.classList.contains('light-theme')) {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+                localStorage.setItem('portfolioTheme', 'light');
+            } else {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+                localStorage.setItem('portfolioTheme', 'dark');
+            }
+        });
+    </script>
+</body>
+</html>

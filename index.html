@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manan Kumar | AI & ML Developer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background Glow -->
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+    <div class="glow-bg glow-3"></div>
+
+    <nav class="navbar">
+        <div class="logo">M<span>K.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Journey</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions" style="display: flex; align-items: center; gap: 1rem;">
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Mode"
+                style="background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); width: 40px; height: 40px; border-radius: 50%; color: var(--text-primary); cursor: pointer; display: flex; justify-content: center; align-items: center; transition: all 0.3s ease; backdrop-filter: blur(10px);">
+                <i class="fas fa-sun" id="themeIcon"></i>
+            </button>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <div class="hero-badge"
+                    style="display:inline-flex; align-items:center; gap:8px; background:rgba(255,255,255,0.05); padding:6px 14px; border-radius:30px; border:1px solid rgba(255,255,255,0.1); margin-bottom:1.5rem; font-size:0.85rem; color:#10b981;">
+                    <span
+                        style="width:8px; height:8px; border-radius:50%; background:#10b981; display:inline-block; box-shadow: 0 0 8px #10b981;"></span>
+                    Available for Internships & Projects
+                </div>
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="name">Manan Kumar</h1>
+                <h2 class="title">
+                    <span class="typing-text"></span><span class="cursor">&nbsp;</span>
+                </h2>
+                <p class="tagline">Crafting intelligent solutions at the intersection of Artificial Intelligence,
+                    Machine Learning, and stunning user experiences. Turning ideas into reality with code, creativity,
+                    and curiosity.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">🚀 View Projects</a>
+                    <a href="resume.html" target="_blank" class="btn btn-secondary">📄 My Resume</a>
+                    <a href="#contact" class="btn btn-secondary">📬 Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <div class="image-placeholder">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about glass-section reveal">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; padding: 0 1rem; margin-bottom: 4rem;">
+                <div
+                    style="font-size: 0.9rem; letter-spacing: 4px; text-transform: uppercase; color: var(--accent-1); font-weight: 700; margin-bottom: 0.5rem;">
+                    Who I am</div>
+                <h2
+                    style="font-size: 3.5rem; font-weight: 900; margin-top: 0; margin-bottom: 0; text-transform: uppercase; color: var(--text-primary);">
+                    ABOUT <span style="color: var(--accent-1);">ME</span></h2>
+            </div>
+            <div class="about-grid">
+                <!-- Avatar card -->
+                <div class="about-card reveal" style="text-align:center;">
+                    <div class="about-avatar">
+                        <img src="WhatsApp Image 2026-04-21 at 7.49.48 PM.jpeg" alt="Manan Kumar"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%; z-index: 1; position: relative;" />
+                    </div>
+                    <h3 style="font-size:1.5rem;font-weight:800;margin-bottom:0.3rem;color:var(--text-primary);">MANAN
+                        KUMAR</h3>
+                    <p style="color:var(--text-primary);font-weight:700;margin-bottom:0.2rem;">AI &amp; ML Developer</p>
+                    <p style="color:var(--text-secondary);font-size:0.9rem;">Manav Rachna University</p>
+                    <div class="about-stat-row">
+                        <div class="about-stat">
+                            <span class="num">6+</span>
+                            <div class="lbl">Tech Skills</div>
+                        </div>
+                        <div class="about-stat">
+                            <span class="num">AI</span>
+                            <div class="lbl">Specialization</div>
+                        </div>
+                        <div class="about-stat">
+                            <span class="num">3+</span>
+                            <div class="lbl">Projects Done</div>
+                        </div>
+                        <div class="about-stat">
+                            <span class="num">∞</span>
+                            <div class="lbl">Curiosity</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text content -->
+                <div class="about-text reveal" style="transition-delay:0.15s;">
+                    <p>
+                        Hey there! I'm <span class="about-highlight">Manan Kumar</span>, a passionate
+                        tech enthusiast currently pursuing my
+                        <span class="about-highlight">B.Tech in Computer Science Engineering</span> with a
+                        specialization
+                        in <span class="about-highlight">Artificial Intelligence &amp; Machine Learning</span> at
+                        Manav Rachna University.
+                    </p>
+                    <p>
+                        I believe technology is the most powerful tool humanity has ever created — and I'm dedicated to
+                        wielding it
+                        thoughtfully. My journey began with a solid foundation in science and mathematics in school, and
+                        evolved into
+                        a deep passion for building smart, scalable, and beautiful digital solutions.
+                    </p>
+                    <p>
+                        On the development side, I love crafting responsive web applications and clean, intuitive user
+                        interfaces.
+                        Whether it's writing elegant Python algorithms, building robust Java applications, or designing
+                        pixel-perfect
+                        UI layouts, I bring both analytical rigor and creative flair to every project.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me exploring the latest AI research papers, experimenting with
+                        CAD
+                        designs,
+                        or sketching UI wireframes. I'm always up for a good challenge and never stop learning — because
+                        in
+                        tech,
+                        standing still means falling behind.
+                    </p>
+                    <p style="margin-top:1.5rem;">
+                        <strong style="color: var(--text-primary);"><i class="fas fa-map-marker-alt"
+                                style="color: var(--accent-3); margin-right: 8px;"></i> Manav Rachna University,
+                            Faridabad, India</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills reveal">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; padding: 0 1rem; margin-bottom: 4rem;">
+                <div
+                    style="font-size: 0.9rem; letter-spacing: 4px; text-transform: uppercase; color: var(--accent-1); font-weight: 700; margin-bottom: 0.5rem;">
+                    What I Know</div>
+                <h2
+                    style="font-size: 3.5rem; font-weight: 900; margin-top: 0; margin-bottom: 1rem; text-transform: uppercase; color: var(--text-primary);">
+                    MY <span style="color: var(--accent-1);">SKILLS</span></h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6; max-width: 600px; margin: 0 auto;">
+                    A blend of programming languages, engineering tools, and design expertise that lets me build
+                    end-to-end solutions.
+                </p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal" style="--card-color: #f59e0b;">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+                        alt="Java" class="skill-icon-img" />
+                    <div class="skill-name">Java</div>
+                    <div class="skill-desc">Object-oriented programming, data structures, algorithms, and backend logic.
+                    </div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-bar" style="width: 80%"></div>
+                    </div>
+                    <div class="skill-level">Advanced · 80%</div>
+                </div>
+                <div class="skill-card reveal" style="--card-color: #3b82f6;">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                        alt="Python" class="skill-icon-img" />
+                    <div class="skill-name">Python</div>
+                    <div class="skill-desc">Data science, machine learning pipelines, automation scripts, and AI model
+                        training.</div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-bar" style="width: 85%"></div>
+                    </div>
+                    <div class="skill-level">Advanced · 85%</div>
+                </div>
+                <div class="skill-card reveal" style="--card-color: #06b6d4;">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+                        alt="C++" class="skill-icon-img" />
+                    <div class="skill-name">C++</div>
+                    <div class="skill-desc">High-performance computing, algorithms, and systems-level programming.</div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-bar" style="width: 75%"></div>
+                    </div>
+                    <div class="skill-level">Intermediate · 75%</div>
+                </div>
+                <div class="skill-card reveal" style="--card-color: #ec4899;">
+                    <svg class="skill-icon-img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round" style="stroke: #ec4899;">
+                        <path
+                            d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                        </path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    <div class="skill-name">CAD Design</div>
+                    <div class="skill-desc">Computer-aided design, 3D modelling, and technical drawing for engineering
+                        projects.</div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-bar" style="width: 70%"></div>
+                    </div>
+                    <div class="skill-level">Intermediate · 70%</div>
+                </div>
+                <div class="skill-card reveal" style="--card-color: #10b981;">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                        alt="Web Development" class="skill-icon-img" />
+                    <div class="skill-name">Web Development</div>
+                    <div class="skill-desc">HTML, CSS, JavaScript — building responsive, performant, and beautiful web
+                        experiences.</div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-bar" style="width: 82%"></div>
+                    </div>
+                    <div class="skill-level">Advanced · 82%</div>
+                </div>
+                <div class="skill-card reveal" style="--card-color: #f59e0b;">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
+                        alt="UI Design" class="skill-icon-img" />
+                    <div class="skill-name">UI Design</div>
+                    <div class="skill-desc">User interface design principles, wireframing, prototyping, and visual
+                        design systems.</div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-bar" style="width: 78%"></div>
+                    </div>
+                    <div class="skill-level">Advanced · 78%</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects reveal">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; padding: 0 1rem; margin-bottom: 4rem;">
+                <div
+                    style="font-size: 0.9rem; letter-spacing: 4px; text-transform: uppercase; color: var(--accent-1); font-weight: 700; margin-bottom: 0.5rem;">
+                    What I've Built</div>
+                <h2
+                    style="font-size: 3.5rem; font-weight: 900; margin-top: 0; margin-bottom: 1rem; text-transform: uppercase; color: var(--text-primary);">
+                    FEATURED <span style="color: var(--accent-1);">PROJECTS</span></h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6; max-width: 600px; margin: 0 auto;">
+                    A showcase of projects that reflect my passion for building smart, beautiful, and functional
+                    applications.
+                </p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card reveal">
+                    <div class="project-img">
+                        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png"
+                            alt="Robot" class="project-img-icon" />
+                    </div>
+                    <div class="project-info">
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>AI</span>
+                            <span>ML</span>
+                        </div>
+                        <h3>AI Chatbot System</h3>
+                        <p>An intelligent conversational agent built using Python and NLP techniques. Capable of
+                            understanding natural language queries and providing contextual responses.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card reveal" style="transition-delay: 0.1s;">
+                    <div class="project-img">
+                        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Globe%20with%20Meridians.png"
+                            alt="Globe" class="project-img-icon" />
+                    </div>
+                    <div class="project-info">
+                        <div class="tech-stack">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A fully responsive, animated personal portfolio showcasing skills, projects, and academic
+                            journey with modern UI design.</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card reveal" style="transition-delay: 0.2s;">
+                    <div class="project-img">
+                        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png"
+                            alt="Chart" class="project-img-icon" />
+                    </div>
+                    <div class="project-info">
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Data Science</span>
+                            <span>ML</span>
+                        </div>
+                        <h3>Data Analysis Dashboard</h3>
+                        <p>A data visualization tool that processes and displays real-world datasets with interactive
+                            charts, pattern detection, and predictive analytics.</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card reveal">
+                    <div class="project-img">
+                        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Artist%20Palette.png"
+                            alt="Palette" class="project-img-icon" />
+                    </div>
+                    <div class="project-info">
+                        <div class="tech-stack">
+                            <span>UI Design</span>
+                            <span>Figma</span>
+                            <span>UX</span>
+                        </div>
+                        <h3>UI Design System</h3>
+                        <p>A comprehensive design system with reusable components, color palettes, typography scales,
+                            and design tokens for scalable product development.</p>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-card reveal" style="transition-delay: 0.1s;">
+                    <div class="project-img">
+                        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Hot%20Beverage.png"
+                            alt="Coffee" class="project-img-icon" />
+                    </div>
+                    <div class="project-info">
+                        <div class="tech-stack">
+                            <span>Java</span>
+                            <span>OOP</span>
+                            <span>DSA</span>
+                        </div>
+                        <h3>Library Management System</h3>
+                        <p>A full-featured Java application for managing library operations including book inventory,
+                            user records, borrowing/returning, and deadline tracking.</p>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card reveal" style="transition-delay: 0.2s;">
+                    <div class="project-img">
+                        <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png"
+                            alt="Wrench" class="project-img-icon" />
+                    </div>
+                    <div class="project-info">
+                        <div class="tech-stack">
+                            <span>CAD</span>
+                            <span>3D Design</span>
+                            <span>Engineering</span>
+                        </div>
+                        <h3>3D CAD Model Project</h3>
+                        <p>Precision engineering design using CAD software — 3D modelling, dimensional analysis, and
+                            technical documentation for a mechanical component.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education/Journey Section -->
+        <section id="education" class="education reveal">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; padding: 0 1rem; margin-bottom: 4rem;">
+                <div
+                    style="font-size: 0.9rem; letter-spacing: 4px; text-transform: uppercase; color: var(--accent-1); font-weight: 700; margin-bottom: 0.5rem;">
+                    My Story</div>
+                <h2
+                    style="font-size: 3.5rem; font-weight: 900; margin-top: 0; margin-bottom: 1rem; text-transform: uppercase; color: var(--text-primary);">
+                    ACADEMIC <span style="color: var(--accent-1);">JOURNEY</span></h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6; max-width: 600px; margin: 0 auto;">
+                    Every milestone shaped who I am today &mdash; a relentless learner on a mission to build a smarter
+                    future.
+                </p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2020 - 2022</span>
+                        <h3>Class XII — Science Stream</h3>
+                        <h4>📚 CBSE Board, India</h4>
+                        <p>Completed my senior secondary education with a focus on Physics, Chemistry, Mathematics, and
+                            Computer Science. Built a strong analytical foundation and discovered my deep passion for
+                            computers and technology. Excelled in logical problem-solving and programming fundamentals.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2022 - Present</span>
+                        <h3>B.Tech — CSE (AI & ML Specialization)</h3>
+                        <h4>🏛️ Manav Rachna University, Faridabad</h4>
+                        <p>Currently pursuing a Bachelor of Technology in Computer Science & Engineering with a
+                            specialized track in Artificial Intelligence and Machine Learning. The curriculum covers
+                            neural networks, deep learning, NLP, computer vision, cloud computing, and advanced
+                            algorithms. Actively participating in hackathons, coding contests, and technical clubs.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">Future</span>
+                        <h3>The Road Ahead 🚀</h3>
+                        <h4>Goals & Aspirations</h4>
+                        <p>Aspiring to contribute to cutting-edge AI research, build impactful products at scale, and
+                            eventually launch a tech startup focused on AI-powered solutions for real-world problems.
+                            Every line of code today is a step towards that vision.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact reveal" style="padding-top: 4rem;">
+            
+            <div style="max-width: 800px; margin: 0 auto; text-align: center; padding: 0 1rem; margin-bottom: 4rem;">
+                <div style="font-size: 0.9rem; letter-spacing: 4px; text-transform: uppercase; color: var(--accent-1); font-weight: 700; margin-bottom: 0.5rem;">
+                    Let's Connect
+                </div>
+                <h2 style="font-size: 3.5rem; font-weight: 900; margin-top: 0; margin-bottom: 1rem; text-transform: uppercase; color: var(--text-primary);">
+                    GET IN <span style="color: var(--accent-1);">TOUCH</span>
+                </h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6; margin: 0 auto;">
+                    Have a project in mind, want to collaborate, or just want to say hi? My inbox is always open!
+                </p>
+            </div>
+
+            <div class="contact-container" style="max-width: 1200px; margin: 0 auto; width: 100%;">
+                
+                <div class="contact-info" style="display: flex; flex-direction: column; justify-content: flex-start;">
+                    <h3 style="font-size: 2.2rem; margin-bottom: 2rem; text-transform: uppercase; font-weight: 800; color: var(--text-primary);">CONTACT INFORMATION</h3>
+                    
+                    <div class="contact-item-card">
+                        <div class="icon-wrap">📧</div>
+                        <div>
+                            <div class="lbl">Email</div>
+                            <div class="val">khandelwalmanan8055@gmail.com</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item-card">
+                        <div class="icon-wrap">📍</div>
+                        <div>
+                            <div class="lbl">Location</div>
+                            <div class="val">Faridabad, Haryana, India</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item-card">
+                        <div class="icon-wrap">🎓</div>
+                        <div>
+                            <div class="lbl">University</div>
+                            <div class="val">Manav Rachna University</div>
+                        </div>
+                    </div>
+
+                    <div class="contact-item-card">
+                        <div class="icon-wrap">💼</div>
+                        <div>
+                            <div class="lbl">Status</div>
+                            <div class="val" style="color: var(--accent-1);">Open to Internships &amp; Collaborations</div>
+                        </div>
+                    </div>
+
+                    <div style="margin-top:2.5rem; padding-left: 1.2rem; border-left: 3px solid var(--accent-1);">
+                        <p style="color:var(--text-primary);font-size:1.05rem;line-height:1.8; font-weight: 500; margin: 0;">
+                            Whether you're a recruiter, fellow developer, or someone with an exciting idea — I'd love to hear from you. Let's build something amazing together! 🚀
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper glass-card" style="padding: 2.5rem; display: flex; flex-direction: column; justify-content: center;">
+                    <form class="contact-form" id="contact-form" action="https://formsubmit.co/khandelwalmanan8055@gmail.com" method="POST">
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label style="display:block; margin-bottom: 0.5rem; font-weight: 700; font-size: 0.85rem; color: var(--text-secondary);">First Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your name" required style="width:100%; border-radius: 8px;">
+                            </div>
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <label style="display:block; margin-bottom: 0.5rem; font-weight: 700; font-size: 0.85rem; color: var(--text-secondary);">Email</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required style="width:100%; border-radius: 8px;">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label style="display:block; margin-bottom: 0.5rem; font-weight: 700; font-size: 0.85rem; color: var(--text-secondary);">Subject</label>
+                            <input type="text" id="subject" name="_subject" placeholder="What's this about?" required style="width:100%; border-radius: 8px;">
+                        </div>
+                        
+                        <div class="form-group" style="margin-bottom: 2rem;">
+                            <label style="display:block; margin-bottom: 0.5rem; font-weight: 700; font-size: 0.85rem; color: var(--text-secondary);">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required style="width:100%; border-radius: 8px; resize: vertical;"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary submit-btn" style="width: 100%; background: linear-gradient(135deg, var(--accent-1), var(--accent-2)); color: #fff; border: none; padding: 1.2rem; border-radius: 12px; font-weight: 700; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);">
+                            ✉️ Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 4rem 2rem; margin-top: 2rem;">
+        <h2 style="font-size: 2.2rem; font-weight: 800; margin-bottom: 0.8rem; color: var(--accent-1);">Manan Kumar</h2>
+        <p style="color: var(--text-primary); font-size: 1.05rem; margin-bottom: 2.5rem; font-weight: 500;">B.Tech CSE
+            &middot; AI &amp; ML Specialization &middot; Manav Rachna University</p>
+
+        <div style="display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 2.5rem;">
+            <a href="https://www.linkedin.com/in/manan-kumar-082415405/" target="_blank"
+                style="width: 50px; height: 50px; border-radius: 50%; background: rgba(128, 128, 128, 0.05); border: 1px solid var(--glass-border); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; text-decoration: none;"
+                onmouseover="this.style.transform='translateY(-3px)'; this.style.background='rgba(128, 128, 128, 0.1)';"
+                onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(128, 128, 128, 0.05)';">
+                <i class="fab fa-linkedin-in" style="font-size: 1.5rem; color: #0077b5;"></i>
+            </a>
+            <a href="https://www.instagram.com/manannn_0777/" target="_blank"
+                style="width: 50px; height: 50px; border-radius: 50%; background: rgba(128, 128, 128, 0.05); border: 1px solid var(--glass-border); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; text-decoration: none;"
+                onmouseover="this.style.transform='translateY(-3px)'; this.style.background='rgba(128, 128, 128, 0.1)';"
+                onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(128, 128, 128, 0.05)';">
+                <i class="fab fa-instagram" style="font-size: 1.5rem; color: #e1306c;"></i>
+            </a>
+            <a href="https://github.com/singodiyamanan" target="_blank"
+                style="width: 50px; height: 50px; border-radius: 50%; background: rgba(128, 128, 128, 0.05); border: 1px solid var(--glass-border); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; text-decoration: none;"
+                onmouseover="this.style.transform='translateY(-3px)'; this.style.background='rgba(128, 128, 128, 0.1)';"
+                onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(128, 128, 128, 0.05)';">
+                <i class="fab fa-github" style="font-size: 1.5rem; color: var(--text-primary);"></i>
+            </a>
+            <a href="https://x.com/MananKumar_03" target="_blank"
+                style="width: 50px; height: 50px; border-radius: 50%; background: rgba(128, 128, 128, 0.05); border: 1px solid var(--glass-border); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; text-decoration: none;"
+                onmouseover="this.style.transform='translateY(-3px)'; this.style.background='rgba(128, 128, 128, 0.1)';"
+                onmouseout="this.style.transform='translateY(0)'; this.style.background='rgba(128, 128, 128, 0.05)';">
+                <i class="fab fa-twitter" style="font-size: 1.5rem; color: #1DA1F2;"></i>
+            </a>
+        </div>
+
+        <p
+            style="color: var(--text-secondary); font-size: 0.95rem; display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-weight: 500;">
+            <span style="font-size: 1.1rem; color: var(--accent-2); font-weight: 700;">&copy;</span> 2026 Manan Kumar.
+            Crafted with 💛 &amp; a lot of ☕
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
